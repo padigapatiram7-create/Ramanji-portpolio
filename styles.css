@@ -34,12 +34,6 @@ body {
 
 a {
   color: inherit;
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 3px;
-}
-
-a[href^="tel:"] {
   text-decoration: none;
 }
 
@@ -263,9 +257,6 @@ h3 {
   color: #586760;
   font-size: 12px;
   font-weight: 600;
-  text-decoration: underline;
-  text-decoration-color: #b6c4a4;
-  text-underline-offset: 4px;
 }
 
 .hero-github {
@@ -811,11 +802,6 @@ h3 {
 .contact-detail a,
 .contact-detail > span:last-child {
   font-weight: 600;
-}
-
-.contact-detail a:hover {
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 .detail-label {
